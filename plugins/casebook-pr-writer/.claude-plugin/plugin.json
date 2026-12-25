@@ -1,7 +1,7 @@
 {
   "name": "casebook-pr-writer",
   "displayName": "Frontend Casebook PR Writer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Write a pull request description a reviewer who has never seen the code can follow: the problem in plain English, each change as how it worked before and what it does now, what was not tested, before and after screenshots, the files changed, checks with exact numbers and steps to test.",
   "author": {
     "name": "Animesh Pandey",
