@@ -1,6 +1,6 @@
 {
   "name": "frontendcasebook",
-  "description": "Plugins from The Frontend Casebook: a frontend reviewer, a debug coach, a symptom finder, a lint hook, mock system design interviews, a report explainer, a worst-case data review and a dashboard review, each linked to the case or chapter that explains it.",
+  "description": "Plugins from The Frontend Casebook: a frontend reviewer, a debug coach, a symptom finder, a lint hook, mock system design interviews, a report explainer, a worst-case data review, a dashboard review and a PR description writer, each linked to the case or chapter that explains it.",
   "owner": {
     "name": "Animesh Pandey",
     "url": "https://frontendcasebook.com/about/"
@@ -102,6 +102,21 @@
         "charts",
         "tables",
         "i18n",
+        "skills"
+      ]
+    },
+    {
+      "name": "casebook-pr-writer",
+      "source": "./plugins/casebook-pr-writer",
+      "description": "Write a pull request description a stranger can review: before and now per change, what was not tested, screenshots, exact checks.",
+      "category": "development",
+      "homepage": "https://frontendcasebook.com/open-source/#casebook-pr-writer",
+      "keywords": [
+        "frontend",
+        "pull-requests",
+        "code-review",
+        "documentation",
+        "writing",
         "skills"
       ]
     }

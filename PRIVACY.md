@@ -1,6 +1,6 @@
 # Privacy
 
-This covers the six plugins in this repository: `casebook`, `casebook-interview`, `casebook-guard`, `casebook-explain`, `casebook-worst-case` and `casebook-dashboard`. Last changed 25 December 2026.
+This covers the seven plugins in this repository: `casebook`, `casebook-interview`, `casebook-guard`, `casebook-explain`, `casebook-worst-case`, `casebook-dashboard` and `casebook-pr-writer`. Last changed 25 December 2026.
 
 ## In short
 
@@ -15,6 +15,7 @@ The plugins collect nothing. They have no server, no analytics and no account, a
 | `casebook-explain` | The report or error you give Claude. | Nowhere new. The skill reads the public report map at frontendcasebook.com/report-map.md and may open the public case pages it links; nothing of yours is sent with them. Reports such as HAR exports can hold cookies and tokens: the skill never repeats them, and suggests removing them before sharing the file again. |
 | `casebook-worst-case` | The component or screen code you point it at. | Nowhere new. It writes a worst-case data set or fixes into your project only when you ask. It may open the public case pages it links on frontendcasebook.com; nothing of yours is sent with them. |
 | `casebook-dashboard` | The dashboard, chart or table code you point it at. | Nowhere new. It changes your project only when you ask for the fixes. It may open the public case pages it links on frontendcasebook.com; nothing of yours is sent with them. |
+| `casebook-pr-writer` | The change you ask it to describe: its diff, commit messages and the issue it closes, and any check results you give it. | Nowhere new. It writes the description in your conversation and posts nothing. It may read the public symptom index at frontendcasebook.com/symptoms.md and open case pages; nothing of yours is sent with them. |
 | `casebook-guard` | The file Claude just wrote or edited. | Nowhere. It runs your project's own `casebook-lint` on your machine and passes any finding back to Claude. |
 
 ## What still applies
