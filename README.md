@@ -28,6 +28,14 @@ Claude Code plugins from [The Frontend Casebook](https://frontendcasebook.com/).
 
 The marketplace is named `frontendcasebook`. Third-party marketplaces don't update on their own unless you turn that on in `/plugin`, under Marketplaces.
 
+### In Gemini CLI
+
+```
+gemini extensions install https://github.com/frontendcasebook/casebook-plugins
+```
+
+`gemini-extension.json` at the root makes this repository one Gemini CLI extension with the nine skills. Gemini CLI reads skills only from `skills/` at the root, so that folder holds copies of each plugin's skills.
+
 ### In other agents
 
 ```
@@ -63,7 +71,7 @@ Report a vulnerability privately: see [SECURITY.md](SECURITY.md). Every plugin, 
 
 ## Updating
 
-`node scripts/sync.mjs` copies the review and debug skills from frontendcasebook.com. Bump `version` in the plugin's `plugin.json` when its content changes, so installs see the new version. Then run `node scripts/cursor.mjs`, which writes the Cursor manifests from the Claude ones; a test fails while they differ.
+`node scripts/sync.mjs` copies the review and debug skills from frontendcasebook.com. Bump `version` in the plugin's `plugin.json` when its content changes, so installs see the new version. Then run `node scripts/cursor.mjs` and `node scripts/gemini.mjs`, which write the Cursor manifests and the Gemini skill copies from the plugins; a test fails while either differs.
 
 ## Tests
 
