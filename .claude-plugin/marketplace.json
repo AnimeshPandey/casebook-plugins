@@ -10,20 +10,51 @@
       "name": "casebook",
       "source": "./plugins/casebook",
       "description": "Review frontend code for 20 faults, coach a bug before fixing it, and find the case for a symptom. Every answer links its case.",
-      "category": "development"
+      "category": "development",
+      "homepage": "https://frontendcasebook.com/open-source/#casebook",
+      "keywords": [
+        "frontend",
+        "code-review",
+        "debugging",
+        "react",
+        "css",
+        "accessibility",
+        "performance",
+        "security",
+        "skills"
+      ]
     },
     {
       "name": "casebook-guard",
       "source": "./plugins/casebook-guard",
       "description": "After Claude edits a JavaScript, JSX or CSS file, run casebook-lint on it and hand back any finding with its case link.",
       "category": "development",
-      "defaultEnabled": false
+      "defaultEnabled": false,
+      "homepage": "https://frontendcasebook.com/open-source/#casebook-guard",
+      "keywords": [
+        "frontend",
+        "eslint",
+        "stylelint",
+        "lint",
+        "hooks",
+        "code-quality",
+        "accessibility"
+      ]
     },
     {
       "name": "casebook-interview",
       "source": "./plugins/casebook-interview",
       "description": "Mock frontend system design interviews: 38 problems, a time box, and a scorecard that links the book chapter for each gap.",
-      "category": "learning"
+      "category": "learning",
+      "homepage": "https://frontendcasebook.com/open-source/#casebook-interview",
+      "keywords": [
+        "frontend",
+        "system-design",
+        "interview",
+        "interview-prep",
+        "practice",
+        "skills"
+      ]
     }
   ]
 }
