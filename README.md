@@ -22,6 +22,10 @@ The marketplace is named `frontendcasebook`. Third-party marketplaces don't upda
 
 The plugins collect and keep nothing; [PRIVACY.md](PRIVACY.md) says what each one reads. Questions and bugs: [issues](https://github.com/frontendcasebook/casebook-plugins/issues).
 
+## Security
+
+Report a vulnerability privately: see [SECURITY.md](SECURITY.md). Every plugin, and what each one can do, is also listed on [frontendcasebook.com/open-source/](https://frontendcasebook.com/open-source/).
+
 ## Licences
 
 - The skill text in `plugins/casebook` is licensed under CC BY 4.0, see [plugins/casebook/LICENSE](plugins/casebook/LICENSE). Credit "The Frontend Casebook" with a link to https://frontendcasebook.com/.
