@@ -82,6 +82,10 @@ Report a vulnerability privately: see [SECURITY.md](SECURITY.md). Every plugin, 
 
 `node scripts/sync.mjs` copies the review and debug skills from frontendcasebook.com. Bump `version` in the plugin's `plugin.json` when its content changes, so installs see the new version. Then run `node scripts/cursor.mjs` and `node scripts/gemini.mjs`, which write the Cursor marketplace file and the Gemini skill copies from the plugins; a test fails while either differs.
 
+### Directory branches
+
+Each plugin's directory listing follows its own branch, `directory-<plugin>`, not `main`. On every push to `main`, the Directory branches workflow moves the branch of each plugin whose folder changed, so the directory re-scans only plugins that changed. A change that is not in a plugin folder triggers no scan.
+
 ## Tests
 
 ```
