@@ -7,7 +7,7 @@ Start it by asking Claude to interview you, for example "Interview me on a news 
 ## Install
 
 ```
-/plugin marketplace add AnimeshPandey/casebook-plugins
+/plugin marketplace add frontendcasebook/casebook-plugins
 /plugin install casebook-interview@frontendcasebook
 ```
 

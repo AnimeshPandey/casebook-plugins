@@ -10,7 +10,7 @@ Claude Code plugins from [The Frontend Casebook](https://frontendcasebook.com/).
 ## Install
 
 ```
-/plugin marketplace add AnimeshPandey/casebook-plugins
+/plugin marketplace add frontendcasebook/casebook-plugins
 /plugin install casebook@frontendcasebook
 /plugin install casebook-interview@frontendcasebook
 ```

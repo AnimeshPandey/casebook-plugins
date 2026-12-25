@@ -1,13 +1,13 @@
 {
   "name": "casebook-interview",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Mock frontend system design interviews: 38 problems, a time box, and a scorecard that links the book chapter for each gap.",
   "author": {
     "name": "Animesh Pandey",
     "url": "https://frontendcasebook.com/about/"
   },
   "homepage": "https://frontendcasebook.com/book/",
-  "repository": "https://github.com/AnimeshPandey/casebook-plugins",
+  "repository": "https://github.com/frontendcasebook/casebook-plugins",
   "license": "CC-BY-4.0 AND MIT",
   "keywords": [
     "frontend",
