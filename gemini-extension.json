@@ -1,0 +1,5 @@
+{
+  "name": "frontendcasebook",
+  "version": "0.1.0",
+  "description": "Skills from The Frontend Casebook: review frontend code, coach a bug, find the case for a symptom, run a mock system design interview, explain a Lighthouse, axe, HAR or bundle report, stress-test a screen with worst-case data, review a dashboard, write a PR description and check a port for parity. Every answer links its case."
+}
