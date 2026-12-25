@@ -72,7 +72,7 @@ Tie access to the identity provider with SCIM and push revocation to open tabs; 
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Builds the import wizard with a worker preview and a clear error list.
 - **Senior:** Implements select all matching with the count fixed at confirmation.

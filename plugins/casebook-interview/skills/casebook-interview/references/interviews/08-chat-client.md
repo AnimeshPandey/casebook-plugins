@@ -70,7 +70,7 @@ Show a connection banner rather than silent failure, mark messages as failed wit
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Sends messages optimistically with a client id, reconciles server acks and keeps order with server sequence numbers.
 - **Senior:** Virtualizes long histories, keeps the scroll anchored when older messages load and announces new ones politely.

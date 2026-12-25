@@ -8,12 +8,9 @@ Three skills from [The Frontend Casebook](https://frontendcasebook.com/):
 
 They run in your own agent. Nothing is sent to the Casebook.
 
-## Install
+## Get it
 
-```
-/plugin marketplace add frontendcasebook/casebook-plugins
-/plugin install casebook@frontendcasebook
-```
+Add it from Claude's plugin directory, or follow the [repository README](https://github.com/frontendcasebook/casebook-plugins#install).
 
 ## Licence
 

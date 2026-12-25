@@ -70,7 +70,7 @@ Keep the base each edit started from and apply with a three-way merge; ask for f
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Shows edits as an inline diff with accept and reject per hunk, from the keyboard.
 - **Senior:** Explains why line-number patches fail while the person types.

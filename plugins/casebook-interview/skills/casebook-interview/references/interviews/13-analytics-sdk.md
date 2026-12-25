@@ -73,7 +73,7 @@ The SDK is a queue with a careful transport: capture cheaply, batch, persist wha
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Batches by size or time, flushes on `pagehide` with `sendBeacon` or `fetch` keepalive, and persists unacknowledged batches with an id.
 - **Senior:** Throttles high-frequency capture, keeps the loader tiny and async, and isolates SDK errors from the host page.

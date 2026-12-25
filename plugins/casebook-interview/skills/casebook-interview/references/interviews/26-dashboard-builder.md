@@ -75,7 +75,7 @@ Put a query planner between widgets and the warehouse: merge compatible queries,
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Builds widgets that render large results without blocking the main thread, using columnar data and downsampled series.
 - **Senior:** Implements cross-filtering that refreshes only the widgets a selection affects.

@@ -70,7 +70,7 @@ Compute the badge from the store, not from a separate counter, so optimistic rea
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Keeps one realtime connection, merges pushed events into a normalized list and marks read optimistically.
 - **Senior:** Announces only the unread count change politely, not every event, and makes the panel keyboard-operable.

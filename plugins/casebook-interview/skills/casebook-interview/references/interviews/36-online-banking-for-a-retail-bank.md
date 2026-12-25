@@ -71,7 +71,7 @@ Keep tokens off the browser, make stolen sessions short-lived or bound to the de
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Builds sign-in and reset forms that give the same answer and timing for every email.
 - **Senior:** Builds the consent page's gesture check with an accessible second-click prompt.

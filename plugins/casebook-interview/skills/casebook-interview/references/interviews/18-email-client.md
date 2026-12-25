@@ -73,7 +73,7 @@ Page and virtualize the list, keep a normalized cache invalidated by tags, sync 
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Virtualizes and pages the message list with cursors and keeps keyboard triage on one active row.
 - **Senior:** Renders message HTML sanitized in a sandboxed frame with remote images blocked by default.

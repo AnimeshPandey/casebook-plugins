@@ -77,7 +77,7 @@ Aggregate on the server and stream summaries; replay runs with the same AG-UI re
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Builds a virtualized fleet view that stays responsive with thousands of live rows and batched updates.
 - **Senior:** Replays a run from stored events with a conformant reducer and builds its span tree for the timeline.

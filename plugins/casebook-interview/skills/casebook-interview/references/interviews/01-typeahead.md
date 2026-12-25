@@ -71,7 +71,7 @@ Measure INP on the input, request count per query, cache hit rate and the share 
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Debounces input, aborts the previous request and ignores stale responses, and keeps an ARIA combobox with active-descendant focus.
 - **Senior:** Sizes the cost: keystrokes per second times debounce gives requests per minute, and a prefix cache makes Backspace free.

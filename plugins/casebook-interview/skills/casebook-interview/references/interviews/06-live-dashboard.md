@@ -69,7 +69,7 @@ Bound every array, because an unbounded series is a memory leak on a wall displa
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Throttles chart updates to the frame rate, buffers incoming points and caps memory per series.
 - **Senior:** Pauses work in hidden tabs and reconnects with a cursor after a drop.

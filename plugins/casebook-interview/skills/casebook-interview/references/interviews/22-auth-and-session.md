@@ -74,7 +74,7 @@ Run OAuth in a backend-for-frontend on the app's origin, give the browser only a
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Uses the authorization code flow with PKCE and state, and explains why tokens do not belong in `localStorage`.
 - **Senior:** Handles 401s with a redirect that returns the user to where they were, and syncs sign-out across tabs.

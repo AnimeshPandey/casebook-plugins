@@ -74,7 +74,7 @@ Split by deploy unit along product areas, with a shell that owns cross-cutting c
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Draws the shell, per-area remotes and error boundaries, and explains how routes map to areas through a manifest.
 - **Senior:** Identifies duplicate framework code as the main performance risk and shares React and the design system as singletons.

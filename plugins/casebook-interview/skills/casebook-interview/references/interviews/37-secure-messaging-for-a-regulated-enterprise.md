@@ -73,7 +73,7 @@ Move the read boundary to the server and make removals reach every local copy, b
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Builds the composer's offline queue and the drafts view for rejected writes.
 - **Senior:** Builds the offline banner, lease countdown and renew-before-travel flow accessibly.

@@ -72,7 +72,7 @@ Be honest about the sync story: comments are append-mostly and ordered by server
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Applies comments optimistically, threads them by parent id and keeps them anchored as the document changes.
 - **Senior:** Sanitises user content, escapes mentions and keeps the thread keyboard-navigable.
