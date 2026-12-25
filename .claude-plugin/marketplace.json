@@ -1,6 +1,6 @@
 {
   "name": "frontendcasebook",
-  "description": "Plugins from The Frontend Casebook: a frontend reviewer, a debug coach, a symptom finder, a lint hook, mock system design interviews and a report explainer, each linked to the case or chapter that explains it.",
+  "description": "Plugins from The Frontend Casebook: a frontend reviewer, a debug coach, a symptom finder, a lint hook, mock system design interviews, a report explainer and a worst-case data review, each linked to the case or chapter that explains it.",
   "owner": {
     "name": "Animesh Pandey",
     "url": "https://frontendcasebook.com/about/"
@@ -70,6 +70,22 @@
         "web-vitals",
         "security-headers",
         "bundle-size",
+        "skills"
+      ]
+    },
+    {
+      "name": "casebook-worst-case",
+      "source": "./plugins/casebook-worst-case",
+      "description": "Find what breaks in a component with the worst real data: long names, unbroken tokens, missing fields, huge money, empty lists, RTL text.",
+      "category": "development",
+      "homepage": "https://frontendcasebook.com/open-source/#casebook-worst-case",
+      "keywords": [
+        "frontend",
+        "edge-cases",
+        "css",
+        "layout",
+        "i18n",
+        "testing",
         "skills"
       ]
     }
