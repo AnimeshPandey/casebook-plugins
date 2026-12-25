@@ -1,6 +1,7 @@
 {
   "name": "casebook",
-  "version": "0.1.4",
+  "displayName": "Frontend Casebook",
+  "version": "0.1.5",
   "description": "Review frontend code for 20 faults, coach a bug before fixing it, and find the case for a symptom. Every answer links its case on frontendcasebook.com.",
   "author": {
     "name": "Animesh Pandey",
@@ -19,5 +20,6 @@
   ],
   "privacyPolicyUrl": "https://github.com/frontendcasebook/casebook-plugins/blob/main/PRIVACY.md",
   "supportUrl": "https://github.com/frontendcasebook/casebook-plugins/issues",
-  "documentationUrl": "https://github.com/frontendcasebook/casebook-plugins/blob/main/plugins/casebook/README.md"
+  "documentationUrl": "https://github.com/frontendcasebook/casebook-plugins/blob/main/plugins/casebook/README.md",
+  "termsOfServiceUrl": "https://github.com/frontendcasebook/casebook-plugins/blob/main/plugins/casebook/LICENSE"
 }

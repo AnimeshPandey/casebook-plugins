@@ -1,4 +1,4 @@
-# casebook
+# Frontend Casebook
 
 Three skills from [The Frontend Casebook](https://frontendcasebook.com/):
 
@@ -6,7 +6,7 @@ Three skills from [The Frontend Casebook](https://frontendcasebook.com/):
 - `debug-coach` asks four questions before it fixes a pasted error, then explains the concept and what to check in DevTools.
 - `find-case` names the case that explains a symptom, from an index of every live case.
 
-They run in your own agent. Nothing is sent to the Casebook.
+They run in your own agent. Nothing is sent to The Frontend Casebook.
 
 ## Get it
 
