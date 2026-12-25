@@ -28,6 +28,15 @@ Claude Code plugins from [The Frontend Casebook](https://frontendcasebook.com/).
 
 The marketplace is named `frontendcasebook`. Third-party marketplaces don't update on their own unless you turn that on in `/plugin`, under Marketplaces.
 
+### In other agents
+
+```
+npx skills add frontendcasebook/casebook-plugins
+npx skills add frontendcasebook/casebook-plugins --skill worst-case
+```
+
+The [skills](https://github.com/vercel-labs/skills) command, from the open skills index at [skills.sh](https://skills.sh/frontendcasebook/casebook-plugins), copies the nine skills into Codex, Gemini CLI, GitHub Copilot, OpenCode and the other agents it supports. Each skill is one `SKILL.md`, so nothing it installs runs. casebook-guard is a hook, not a skill, so it isn't included.
+
 ### In Cursor
 
 Every plugin except casebook-guard also has a `.cursor-plugin/plugin.json`, and `.cursor-plugin/marketplace.json` lists them. Until they are in the Cursor Marketplace, a team can import this repository as a team marketplace (Dashboard, Plugins & MCPs, New marketplace), or you can copy a plugin's folder into `~/.cursor/plugins/local` and reload the window. casebook-guard is left out because its hook reads Claude Code's hook input, which Cursor's hooks don't send.
