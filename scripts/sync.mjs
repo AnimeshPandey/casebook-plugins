@@ -1,4 +1,4 @@
-import { writeFile } from 'node:fs/promises';
+import { mkdir, rm, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 
 const site = 'https://frontendcasebook.com';
@@ -8,6 +8,8 @@ const get = async (url, as = 'text') => {
   if (!r.ok) throw new Error(`${r.status} ${url}`);
   return r[as]();
 };
+
+export const interviewRefs = 'plugins/casebook-interview/skills/casebook-interview/references';
 
 export async function build() {
   const files = {};
@@ -21,11 +23,27 @@ export async function build() {
     .filter(([slug]) => live.has(slug))
     .map(([slug, list]) => `- ${list.map((s) => s.text).join('; ')} → [${live.get(slug).title}](${live.get(slug).url})`);
   files['plugins/casebook/skills/find-case/references/symptoms.md'] = `# Symptoms and the case that explains each\n\n${lines.join('\n')}\n`;
+
+  const chapters = await get(`${raw}/fdm/chapters.json`, 'json');
+  const interviews = await get(`${raw}/fdm/interviews.json`, 'json');
+  const book = (slug) => `${site}/book/${slug}/`;
+  const slugs = new Set(chapters.map((c) => c.slug));
+  const byNum = new Map(chapters.map((c) => [c.num, c]));
+  const toBook = (md) => md.replace(/https:\/\/github\.com\/AnimeshPandey\/frontend-design-mastery\/tree\/[^/]+\/chapters\/part-\d+\/([a-z0-9-]+)\//g, (u, slug) => (slugs.has(slug) ? book(slug) : u));
+  for (const iv of interviews) {
+    const read = iv.chapters.map((n) => byNum.get(n)).filter(Boolean).map((c) => `[${c.num} ${c.title}](${book(c.slug)})`).join(', ');
+    const body = iv.sections.map((x) => `## ${x.heading}\n\n${toBook(x.body)}`).join('\n\n');
+    files[`${interviewRefs}/interviews/${iv.slug}.md`] = `# ${iv.title}\n\nBook chapters: ${read}\n\n${body}\n`;
+  }
+  files[`${interviewRefs}/problems.md`] = `# Problems\n\n${interviews.map((iv) => `- \`${iv.slug}\`: ${iv.title}`).join('\n')}\n`;
+  files[`${interviewRefs}/chapters.md`] = `# Book chapters\n\n${chapters.map((c) => `- [${c.num} ${c.title}](${book(c.slug)}): ${c.summary}`).join('\n')}\n`;
   return { files, missing: cases.filter((c) => !symptoms[c.slug]).map((c) => c.slug) };
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const { files, missing } = await build();
+  await rm(`${interviewRefs}/interviews`, { recursive: true, force: true });
+  await mkdir(`${interviewRefs}/interviews`, { recursive: true });
   for (const [path, text] of Object.entries(files)) await writeFile(path, text);
   console.log(`Wrote ${Object.keys(files).length} files.${missing.length ? ` Live cases with no symptoms: ${missing.join(', ')}` : ''}`);
 }

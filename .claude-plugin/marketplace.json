@@ -1,6 +1,6 @@
 {
   "name": "frontendcasebook",
-  "description": "Plugins from The Frontend Casebook: a frontend reviewer, a debug coach and a symptom finder, each linked to the case that explains it.",
+  "description": "Plugins from The Frontend Casebook: a frontend reviewer, a debug coach, a symptom finder and mock system design interviews, each linked to the case or chapter that explains it.",
   "owner": {
     "name": "Animesh Pandey",
     "url": "https://frontendcasebook.com/about/"
@@ -11,6 +11,12 @@
       "source": "./plugins/casebook",
       "description": "Review frontend code for 20 faults, coach a bug before fixing it, and find the case for a symptom. Every answer links its case.",
       "category": "development"
+    },
+    {
+      "name": "casebook-interview",
+      "source": "./plugins/casebook-interview",
+      "description": "Mock frontend system design interviews: 38 problems, a time box, and a scorecard that links the book chapter for each gap.",
+      "category": "learning"
     }
   ]
 }
