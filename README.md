@@ -6,7 +6,7 @@ Claude Code plugins from [The Frontend Casebook](https://frontendcasebook.com/).
 | --- | --- | --- |
 | [casebook](plugins/casebook) | Skills: review frontend code for 20 faults, coach a bug before fixing it, find the case for a symptom. | CC BY 4.0 |
 | [casebook-guard](plugins/casebook-guard) | Hook: after Claude edits a JS, JSX or CSS file, run `casebook-lint` on it. Off by default; needs [`@frontendcasebook/eslint-plugin`](https://www.npmjs.com/package/@frontendcasebook/eslint-plugin) in the project. | MIT |
-| [casebook-interview](plugins/casebook-interview) | Skill: a mock frontend system design interview on one of 38 problems, scored with a link to the chapter for each gap. | CC BY 4.0, interviews MIT |
+| [casebook-interview](plugins/casebook-interview) | Skill: a mock frontend system design interview on one of 38 problems, scored with a link to the chapter for each gap. | CC BY 4.0 |
 
 ## Install
 
@@ -25,13 +25,13 @@ The plugins collect and keep nothing; [PRIVACY.md](PRIVACY.md) says what each on
 ## Licences
 
 - The skill text in `plugins/casebook` is licensed under CC BY 4.0, see [plugins/casebook/LICENSE](plugins/casebook/LICENSE). Credit "The Frontend Casebook" with a link to https://frontendcasebook.com/.
-- The skill text in `plugins/casebook-interview` is licensed under CC BY 4.0. Its interviews and chapter list come from [Frontend Design Mastery](https://github.com/AnimeshPandey/frontend-design-mastery) under the MIT licence, see [its LICENSE](plugins/casebook-interview/skills/casebook-interview/references/LICENSE).
+- The skill text in `plugins/casebook-interview` is licensed under CC BY 4.0. The interviews and chapters it reads from frontendcasebook.com come from [Frontend Design Mastery](https://github.com/AnimeshPandey/frontend-design-mastery) under the MIT licence.
 - The code (`plugins/casebook-guard`, `scripts`, `tests` and the workflows) is MIT licensed, see [LICENSE](LICENSE).
 - The cases on frontendcasebook.com are not covered by either licence. The plugins link to them.
 
 ## Updating
 
-`node scripts/sync.mjs` copies the review and debug skills from frontendcasebook.com and rebuilds the interviews and chapter list from the book data The Frontend Casebook publishes. Bump `version` in the plugin's `plugin.json` when its content changes, so installs see the new version.
+`node scripts/sync.mjs` copies the review and debug skills from frontendcasebook.com. Bump `version` in the plugin's `plugin.json` when its content changes, so installs see the new version.
 
 ## Tests
 
