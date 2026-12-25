@@ -19,6 +19,6 @@ test('every Casebook link opens a live page', async () => {
       if (!r.ok) dead.push(`${r.status} ${u}`);
     }));
   }
-  assert.ok(urls.size > 200, `found only ${urls.size} links`);
+  assert.ok(urls.size > 150, `found only ${urls.size} links`);
   assert.deepEqual(dead, []);
 });

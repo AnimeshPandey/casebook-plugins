@@ -1,7 +1,7 @@
 {
   "name": "casebook",
   "displayName": "Frontend Casebook",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Review frontend code for 20 faults, coach a bug before fixing it, and find the case for a symptom. Every answer links its case on frontendcasebook.com.",
   "author": {
     "name": "Animesh Pandey",

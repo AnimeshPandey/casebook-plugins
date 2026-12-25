@@ -24,14 +24,14 @@ The plugins collect and keep nothing; [PRIVACY.md](PRIVACY.md) says what each on
 
 ## Licences
 
-- The skill text and the symptom index in `plugins/casebook` are licensed under CC BY 4.0, see [plugins/casebook/LICENSE](plugins/casebook/LICENSE). Credit "The Frontend Casebook" with a link to https://frontendcasebook.com/.
+- The skill text in `plugins/casebook` is licensed under CC BY 4.0, see [plugins/casebook/LICENSE](plugins/casebook/LICENSE). Credit "The Frontend Casebook" with a link to https://frontendcasebook.com/.
 - The skill text in `plugins/casebook-interview` is licensed under CC BY 4.0. Its interviews and chapter list come from [Frontend Design Mastery](https://github.com/AnimeshPandey/frontend-design-mastery) under the MIT licence, see [its LICENSE](plugins/casebook-interview/skills/casebook-interview/references/LICENSE).
 - The code (`plugins/casebook-guard`, `scripts`, `tests` and the workflows) is MIT licensed, see [LICENSE](LICENSE).
 - The cases on frontendcasebook.com are not covered by either licence. The plugins link to them.
 
 ## Updating
 
-`node scripts/sync.mjs` copies the review and debug skills from frontendcasebook.com, rebuilds the symptom index from The Frontend Casebook's live cases, and rebuilds the interviews and chapter list from the book data The Frontend Casebook publishes. Bump `version` in the plugin's `plugin.json` when its content changes, so installs see the new version.
+`node scripts/sync.mjs` copies the review and debug skills from frontendcasebook.com and rebuilds the interviews and chapter list from the book data The Frontend Casebook publishes. Bump `version` in the plugin's `plugin.json` when its content changes, so installs see the new version.
 
 ## Tests
 
@@ -39,4 +39,4 @@ The plugins collect and keep nothing; [PRIVACY.md](PRIVACY.md) says what each on
 node --test 'tests/*.test.mjs'
 ```
 
-The guard tests need the lint rules. Install them with `npm install --prefix /tmp/lint @frontendcasebook/eslint-plugin eslint stylelint` and set `CASEBOOK_ESLINT_PLUGIN_DIR=/tmp/lint/node_modules/@frontendcasebook/eslint-plugin`; without it they are skipped. The other tests read frontendcasebook.com. One checks that every Frontend Casebook link opens a live page; the other fails when the copies are behind the site, which a new case does. Then run `node scripts/sync.mjs` and commit.
+The guard tests need the lint rules. Install them with `npm install --prefix /tmp/lint @frontendcasebook/eslint-plugin eslint stylelint` and set `CASEBOOK_ESLINT_PLUGIN_DIR=/tmp/lint/node_modules/@frontendcasebook/eslint-plugin`; without it they are skipped. The other tests read frontendcasebook.com. One checks that every Frontend Casebook link opens a live page; the other fails when the copies are behind the site, which a change to the review or debug skill, or to the book, does. Then run `node scripts/sync.mjs` and commit.

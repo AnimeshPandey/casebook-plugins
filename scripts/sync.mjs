@@ -9,8 +9,6 @@ const get = async (url, as = 'text') => {
   return r[as]();
 };
 
-const plain = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s*→\s*/g, ', ').replace(/[“”]/g, '"').replace(/[‘’]/g, "'").replace(/…/g, '...').replace(/`/g, '');
-
 // Claude's plugin directory refuses text that reads like a command, flag, variable or config file name.
 export const commandLike = /\/plugin (install|marketplace)\b|(^|\s)-{1,2}[a-z]|\$[A-Za-z{(]|&#?\w+;|\b(npm|npx|pnpm|yarn|curl|wget|brew|pip|sudo|git)\b|\b[\w-]+(\.[\w-]+)*\.(json|[cm]?js|jsx|tsx?|ya?ml|toml|env|lock|sh)\b|\b[A-Z]{2,}_[A-Z_]+\b/;
 
@@ -21,16 +19,6 @@ export async function build() {
   for (const skill of ['casebook-review', 'debug-coach']) {
     files[`plugins/casebook/skills/${skill}/SKILL.md`] = await get(`${site}/tools/skills/${skill}/SKILL.md`);
   }
-  const { cases } = await get(`${site}/data/cases.json`, 'json');
-  const symptoms = await get(`${raw}/symptoms.json`, 'json');
-  const live = new Map(cases.map((c) => [c.slug, c]));
-  const lines = Object.entries(symptoms)
-    .filter(([slug]) => live.has(slug))
-    .map(([slug, list]) => [slug, list.map((s) => s.text).filter((t) => !commandLike.test(t) && !/\w\(\)|\bthis\.\w/.test(t))])
-    .map(([slug, list]) => [slug, list.length ? list : [live.get(slug).title]])
-    .map(([slug, list]) => plain(`- [${live.get(slug).title}](${live.get(slug).url}): ${list.join('; ')}`));
-  files['plugins/casebook/skills/find-case/references/symptoms.md'] = `# Symptoms and the case that explains each\n\n${lines.join('\n')}\n`;
-
   const chapters = await get(`${raw}/fdm/chapters.json`, 'json');
   const interviews = await get(`${raw}/fdm/interviews.json`, 'json');
   const book = (slug) => `${site}/book/${slug}/`;
@@ -44,13 +32,13 @@ export async function build() {
   }
   files[`${interviewRefs}/problems.md`] = `# Problems\n\n${interviews.map((iv) => `- \`${iv.slug}\`: ${iv.title}`).join('\n')}\n`;
   files[`${interviewRefs}/chapters.md`] = `# Book chapters\n\n${chapters.map((c) => `- [${c.num} ${c.title}](${book(c.slug)}): ${c.summary}`).join('\n')}\n`;
-  return { files, missing: cases.filter((c) => !symptoms[c.slug]).map((c) => c.slug) };
+  return { files };
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const { files, missing } = await build();
+  const { files } = await build();
   await rm(`${interviewRefs}/interviews`, { recursive: true, force: true });
   await mkdir(`${interviewRefs}/interviews`, { recursive: true });
   for (const [path, text] of Object.entries(files)) await writeFile(path, text);
-  console.log(`Wrote ${Object.keys(files).length} files.${missing.length ? ` Live cases with no symptoms: ${missing.join(', ')}` : ''}`);
+  console.log(`Wrote ${Object.keys(files).length} files.`);
 }
