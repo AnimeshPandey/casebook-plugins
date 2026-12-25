@@ -18,6 +18,10 @@ Claude Code plugins from [The Frontend Casebook](https://frontendcasebook.com/).
 
 The marketplace is named `frontendcasebook`. Third-party marketplaces don't update on their own unless you turn that on in `/plugin`, under Marketplaces.
 
+## Privacy
+
+The plugins collect and keep nothing; [PRIVACY.md](PRIVACY.md) says what each one reads. Questions and bugs: [issues](https://github.com/frontendcasebook/casebook-plugins/issues).
+
 ## Licences
 
 - The skill text and the symptom index in `plugins/casebook` are licensed under CC BY 4.0, see [plugins/casebook/LICENSE](plugins/casebook/LICENSE). Credit "The Frontend Casebook" with a link to https://frontendcasebook.com/.

@@ -121,6 +121,7 @@
 - A mostly static page ignores taps for a moment after it appears; Hydration shows up as one long task in the Performance panel → [Islands vs Full Hydration on Marketing Pages](https://frontendcasebook.com/partial-hydration-islands/)
 - A row's menu is cut off by its card's overflow: hidden; Escape doesn't close a dropdown menu, and two can be open at once → [Popover API vs Div Hacks](https://frontendcasebook.com/popover-api-native/)
 - Clicking a menu item in a portal just closes the menu; Choosing a menu item also triggers the card's click handler → [Portals and the Missing Layer](https://frontendcasebook.com/portal-modal-layer/)
+- A renamed item shows the old name in a list until reload; Counts and search results are stale after an edit → [Invalidate by Tag After a Mutation](https://frontendcasebook.com/query-invalidation-tags/)
 - Live prices on screen fall seconds behind during busy periods; A dashboard tab's memory grows while a WebSocket feed is busy → [WebSocket Dashboards and Backpressure](https://frontendcasebook.com/real-time-dashboard-backpressure/)
 - A renamed user shows the old name in some places until reload; The same person appears with two names in one thread → [Normalized State for Lists](https://frontendcasebook.com/redux-normalized-entities/)
 - A widget rendered in an iframe can read the app's storage; A tool's HTML output runs scripts with the app's origin → [Sandboxing Untrusted Tool Output](https://frontendcasebook.com/sandboxed-tool-iframe/)
