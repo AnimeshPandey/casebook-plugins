@@ -1,6 +1,6 @@
 {
   "name": "frontendcasebook",
-  "description": "Plugins from The Frontend Casebook: a frontend reviewer, a debug coach, a symptom finder, a lint hook, mock system design interviews, a report explainer, a worst-case data review, a dashboard review and a PR description writer, each linked to the case or chapter that explains it.",
+  "description": "Plugins from The Frontend Casebook: a frontend reviewer, a debug coach, a symptom finder, a lint hook, mock system design interviews, a report explainer, a worst-case data review, a dashboard review, a PR description writer and a port parity check, each linked to the case or chapter that explains it.",
   "owner": {
     "name": "Animesh Pandey",
     "url": "https://frontendcasebook.com/about/"
@@ -117,6 +117,21 @@
         "code-review",
         "documentation",
         "writing",
+        "skills"
+      ]
+    },
+    {
+      "name": "casebook-parity",
+      "source": "./plugins/casebook-parity",
+      "description": "Compare an old and a new version of a screen and list every gap a user would notice, each marked fix or keep, with its case.",
+      "category": "development",
+      "homepage": "https://frontendcasebook.com/open-source/#casebook-parity",
+      "keywords": [
+        "frontend",
+        "migration",
+        "refactoring",
+        "design-system",
+        "accessibility",
         "skills"
       ]
     }
