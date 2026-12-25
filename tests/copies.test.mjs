@@ -21,3 +21,8 @@ test('the casebook plugin has no text the directory reads as a command', async (
   }
   assert.deepEqual(hits, []);
 });
+
+test('the symptom index is plain ASCII with no backticks', async () => {
+  const text = await readFile('plugins/casebook/skills/find-case/references/symptoms.md', 'utf8');
+  assert.deepEqual(text.match(/[^\x00-\x7f`]/g) ?? [], []);
+});
