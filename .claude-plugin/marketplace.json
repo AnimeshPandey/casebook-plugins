@@ -1,6 +1,6 @@
 {
   "name": "frontendcasebook",
-  "description": "Plugins from The Frontend Casebook: a frontend reviewer, a debug coach, a symptom finder, a lint hook, mock system design interviews, a report explainer and a worst-case data review, each linked to the case or chapter that explains it.",
+  "description": "Plugins from The Frontend Casebook: a frontend reviewer, a debug coach, a symptom finder, a lint hook, mock system design interviews, a report explainer, a worst-case data review and a dashboard review, each linked to the case or chapter that explains it.",
   "owner": {
     "name": "Animesh Pandey",
     "url": "https://frontendcasebook.com/about/"
@@ -86,6 +86,22 @@
         "layout",
         "i18n",
         "testing",
+        "skills"
+      ]
+    },
+    {
+      "name": "casebook-dashboard",
+      "source": "./plugins/casebook-dashboard",
+      "description": "Review a dashboard, chart or data table for figures a reader would misread: currency, rounding, time zones, comparisons, axes, states.",
+      "category": "development",
+      "homepage": "https://frontendcasebook.com/open-source/#casebook-dashboard",
+      "keywords": [
+        "frontend",
+        "dashboard",
+        "data-visualization",
+        "charts",
+        "tables",
+        "i18n",
         "skills"
       ]
     }
