@@ -1,7 +1,7 @@
 {
   "name": "casebook-guard",
   "displayName": "Frontend Casebook Guard",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "After Claude edits a JavaScript, JSX or CSS file, run casebook-lint on it and hand back each finding with its case link.",
   "author": {
     "name": "Animesh Pandey",

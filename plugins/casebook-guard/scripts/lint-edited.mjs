@@ -16,7 +16,7 @@ try {
 }
 
 try {
-  execFileSync(process.execPath, [bin, file, '--format', 'text'], { cwd: cwd || process.env.CLAUDE_PROJECT_DIR || path.dirname(file), stdio: 'pipe' });
+  execFileSync(process.execPath, [bin, file, '--format', 'text'], { cwd: cwd || path.dirname(file), stdio: 'pipe' });
 } catch (e) {
   const out = String(e.stdout || '') + String(e.stderr || '');
   // Exit 2 hands stderr to Claude; any other failure stays silent.

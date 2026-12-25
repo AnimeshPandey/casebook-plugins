@@ -4,14 +4,13 @@ A mock frontend system design interview. Claude plays the interviewer on one of 
 
 Start it by asking Claude to interview you, for example "Interview me on a news feed, staff level."
 
-## Install
+## Get it
 
-```
-/plugin marketplace add frontendcasebook/casebook-plugins
-/plugin install casebook-interview@frontendcasebook
-```
+Add it from Claude's plugin directory, or follow the [repository README](https://github.com/frontendcasebook/casebook-plugins#install).
+
+It reads each problem and the chapter list from public pages on [frontendcasebook.com](https://frontendcasebook.com/book/rounds/), so it needs web access. Nothing of yours is sent to The Frontend Casebook.
 
 ## Licence
 
-- The skill text (`SKILL.md`) is © Animesh Pandey, [The Frontend Casebook](https://frontendcasebook.com/), licensed under [CC BY 4.0](LICENSE).
-- The interviews and the chapter list in `references` come from [Frontend Design Mastery](https://github.com/AnimeshPandey/frontend-design-mastery) and are MIT licensed, see [references/LICENSE](skills/casebook-interview/references/LICENSE).
+- The skill text is © Animesh Pandey, [The Frontend Casebook](https://frontendcasebook.com/), licensed under [CC BY 4.0](LICENSE).
+- The interviews and chapters it reads come from [Frontend Design Mastery](https://github.com/AnimeshPandey/frontend-design-mastery), MIT licensed.
