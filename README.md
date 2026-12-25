@@ -1,4 +1,4 @@
-# Casebook plugins
+# Frontend Casebook plugins
 
 Claude Code plugins from [The Frontend Casebook](https://frontendcasebook.com/). Each answer links the case or book chapter that explains it.
 
@@ -31,7 +31,7 @@ The plugins collect and keep nothing; [PRIVACY.md](PRIVACY.md) says what each on
 
 ## Updating
 
-`node scripts/sync.mjs` copies the review and debug skills from frontendcasebook.com, rebuilds the symptom index from the Casebook's live cases, and rebuilds the interviews and chapter list from the book data the Casebook publishes. Bump `version` in the plugin's `plugin.json` when its content changes, so installs see the new version.
+`node scripts/sync.mjs` copies the review and debug skills from frontendcasebook.com, rebuilds the symptom index from The Frontend Casebook's live cases, and rebuilds the interviews and chapter list from the book data The Frontend Casebook publishes. Bump `version` in the plugin's `plugin.json` when its content changes, so installs see the new version.
 
 ## Tests
 
@@ -39,4 +39,4 @@ The plugins collect and keep nothing; [PRIVACY.md](PRIVACY.md) says what each on
 node --test 'tests/*.test.mjs'
 ```
 
-The guard tests need the lint rules. Install them with `npm install --prefix /tmp/lint @frontendcasebook/eslint-plugin eslint stylelint` and set `CASEBOOK_ESLINT_PLUGIN_DIR=/tmp/lint/node_modules/@frontendcasebook/eslint-plugin`; without it they are skipped. The other tests read frontendcasebook.com. One checks that every Casebook link opens a live page; the other fails when the copies are behind the site, which a new case does. Then run `node scripts/sync.mjs` and commit.
+The guard tests need the lint rules. Install them with `npm install --prefix /tmp/lint @frontendcasebook/eslint-plugin eslint stylelint` and set `CASEBOOK_ESLINT_PLUGIN_DIR=/tmp/lint/node_modules/@frontendcasebook/eslint-plugin`; without it they are skipped. The other tests read frontendcasebook.com. One checks that every Frontend Casebook link opens a live page; the other fails when the copies are behind the site, which a new case does. Then run `node scripts/sync.mjs` and commit.

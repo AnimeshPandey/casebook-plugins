@@ -1,4 +1,4 @@
-# casebook-interview
+# Frontend Casebook Interview
 
 A mock frontend system design interview. Claude plays the interviewer on one of 38 problems, from a typeahead to an agent that books travel. It answers your clarifying questions, keeps to the problem's time box and pushes on what you skip. At the end it scores you against Senior, Staff or Principal expectations, with a link to the [book](https://frontendcasebook.com/book/) chapter for each gap.
 
