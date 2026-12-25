@@ -1,0 +1,16 @@
+{
+  "name": "frontendcasebook",
+  "description": "Plugins from The Frontend Casebook: a frontend reviewer, a debug coach and a symptom finder, each linked to the case that explains it.",
+  "owner": {
+    "name": "Animesh Pandey",
+    "url": "https://frontendcasebook.com/about/"
+  },
+  "plugins": [
+    {
+      "name": "casebook",
+      "source": "./plugins/casebook",
+      "description": "Review frontend code for 20 faults, coach a bug before fixing it, and find the case for a symptom. Every answer links its case.",
+      "category": "development"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+# casebook
+
+Three skills from [The Frontend Casebook](https://frontendcasebook.com/):
+
+- `casebook-review` checks a diff or a file for 20 faults, and only those. Each comment links the case with the broken and fixed demo.
+- `debug-coach` asks four questions before it fixes a pasted error, then explains the concept and what to check in DevTools.
+- `find-case` names the case that explains a symptom, from an index of every live case.
+
+They run in your own agent. Nothing is sent to the Casebook.
+
+## Install
+
+```
+/plugin marketplace add AnimeshPandey/casebook-plugins
+/plugin install casebook@frontendcasebook
+```
+
+## Licence
+
+The skill text and the symptom index in this folder are © Animesh Pandey, [The Frontend Casebook](https://frontendcasebook.com/), licensed under [CC BY 4.0](LICENSE). You may copy and change them if you credit the Casebook with a link.
+
+The cases they link to are not covered by this licence.
