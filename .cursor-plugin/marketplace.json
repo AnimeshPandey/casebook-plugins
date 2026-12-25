@@ -10,37 +10,150 @@
     {
       "name": "casebook",
       "source": "./plugins/casebook",
-      "description": "Review frontend code for 20 faults, coach a bug before fixing it, and find the case for a symptom. Every answer links its case."
+      "description": "Review frontend code for 20 faults, coach a bug before fixing it, and find the case for a symptom. Every answer links its case on frontendcasebook.com.",
+      "version": "0.1.6",
+      "author": {
+        "name": "Animesh Pandey"
+      },
+      "homepage": "https://frontendcasebook.com/open-source/#casebook",
+      "repository": "https://github.com/frontendcasebook/casebook-plugins",
+      "license": "CC-BY-4.0",
+      "keywords": [
+        "frontend",
+        "code-review",
+        "react",
+        "css",
+        "accessibility",
+        "debugging"
+      ],
+      "logo": "https://raw.githubusercontent.com/frontendcasebook/casebook-plugins/main/assets/logo.png"
     },
     {
       "name": "casebook-interview",
       "source": "./plugins/casebook-interview",
-      "description": "Mock frontend system design interviews: 38 problems, a time box, and a scorecard that links the book chapter for each gap."
+      "description": "Mock frontend system design interviews: 38 problems, a time box, and a scorecard that links the book chapter for each gap.",
+      "version": "0.1.5",
+      "author": {
+        "name": "Animesh Pandey"
+      },
+      "homepage": "https://frontendcasebook.com/open-source/#casebook-interview",
+      "repository": "https://github.com/frontendcasebook/casebook-plugins",
+      "license": "CC-BY-4.0",
+      "keywords": [
+        "frontend",
+        "system-design",
+        "interview",
+        "practice"
+      ],
+      "logo": "https://raw.githubusercontent.com/frontendcasebook/casebook-plugins/main/assets/logo.png"
     },
     {
       "name": "casebook-explain",
       "source": "./plugins/casebook-explain",
-      "description": "Explain a Lighthouse, axe, HAR, headers, bundle, trace or browser error report in plain English, with the case behind each finding."
+      "description": "Explain a Lighthouse report, axe results, a HAR export, response headers, bundle stats, a Chrome trace or a browser error in plain English, and link the Frontend Casebook case behind each finding.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Animesh Pandey"
+      },
+      "homepage": "https://frontendcasebook.com/open-source/#casebook-explain",
+      "repository": "https://github.com/frontendcasebook/casebook-plugins",
+      "license": "CC-BY-4.0",
+      "keywords": [
+        "frontend",
+        "lighthouse",
+        "accessibility",
+        "performance",
+        "web-vitals",
+        "security-headers",
+        "bundle-size"
+      ],
+      "logo": "https://raw.githubusercontent.com/frontendcasebook/casebook-plugins/main/assets/logo.png"
     },
     {
       "name": "casebook-worst-case",
       "source": "./plugins/casebook-worst-case",
-      "description": "Find what breaks in a component with the worst real data: long names, unbroken tokens, missing fields, huge money, empty lists, RTL text."
+      "description": "Find what breaks in a component when it gets the worst real data, such as long names, unbroken tokens, missing fields, huge or negative money, empty and long lists, right-to-left text and emoji, with the fix and the Frontend Casebook case for each.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Animesh Pandey"
+      },
+      "homepage": "https://frontendcasebook.com/open-source/#casebook-worst-case",
+      "repository": "https://github.com/frontendcasebook/casebook-plugins",
+      "license": "CC-BY-4.0",
+      "keywords": [
+        "frontend",
+        "edge-cases",
+        "css",
+        "layout",
+        "i18n",
+        "testing",
+        "accessibility"
+      ],
+      "logo": "https://raw.githubusercontent.com/frontendcasebook/casebook-plugins/main/assets/logo.png"
     },
     {
       "name": "casebook-dashboard",
       "source": "./plugins/casebook-dashboard",
-      "description": "Review a dashboard, chart or data table for figures a reader would misread: currency, rounding, time zones, comparisons, axes, states."
+      "description": "Review an analytics dashboard, report page, chart or data table for figures a reader would misread: currency and number formatting, rounding and totals, date ranges and time zones, comparisons, chart axes and colours, wide tables, and loading, empty and partial states, with the Frontend Casebook case for each finding.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Animesh Pandey"
+      },
+      "homepage": "https://frontendcasebook.com/open-source/#casebook-dashboard",
+      "repository": "https://github.com/frontendcasebook/casebook-plugins",
+      "license": "CC-BY-4.0",
+      "keywords": [
+        "frontend",
+        "dashboard",
+        "data-visualization",
+        "charts",
+        "tables",
+        "i18n",
+        "code-review"
+      ],
+      "logo": "https://raw.githubusercontent.com/frontendcasebook/casebook-plugins/main/assets/logo.png"
     },
     {
       "name": "casebook-pr-writer",
       "source": "./plugins/casebook-pr-writer",
-      "description": "Write a pull request description a stranger can review: before and now per change, what was not tested, screenshots, exact checks."
+      "description": "Write a pull request description a reviewer who has never seen the code can follow: the problem in plain English, each change as how it worked before and what it does now, what was not tested, before and after screenshots, the files changed, checks with exact numbers and steps to test.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Animesh Pandey"
+      },
+      "homepage": "https://frontendcasebook.com/open-source/#casebook-pr-writer",
+      "repository": "https://github.com/frontendcasebook/casebook-plugins",
+      "license": "CC-BY-4.0",
+      "keywords": [
+        "frontend",
+        "pull-requests",
+        "code-review",
+        "documentation",
+        "writing",
+        "github"
+      ],
+      "logo": "https://raw.githubusercontent.com/frontendcasebook/casebook-plugins/main/assets/logo.png"
     },
     {
       "name": "casebook-parity",
       "source": "./plugins/casebook-parity",
-      "description": "Compare an old and a new version of a screen and list every gap a user would notice, each marked fix or keep, with its case."
+      "description": "Compare an old and a new version of the same screen, after a port, rewrite or redesign, and list every difference a user would notice in copy, states, interactions, keyboard and focus, what is remembered, styles and responsive layout, with a fix or keep verdict and the Frontend Casebook case for each gap.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Animesh Pandey"
+      },
+      "homepage": "https://frontendcasebook.com/open-source/#casebook-parity",
+      "repository": "https://github.com/frontendcasebook/casebook-plugins",
+      "license": "CC-BY-4.0",
+      "keywords": [
+        "frontend",
+        "migration",
+        "refactoring",
+        "design-system",
+        "accessibility",
+        "code-review"
+      ],
+      "logo": "https://raw.githubusercontent.com/frontendcasebook/casebook-plugins/main/assets/logo.png"
     }
   ]
 }

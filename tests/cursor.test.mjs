@@ -23,10 +23,10 @@ test('every Cursor plugin meets the submission checklist', () => {
     assert.match(name, kebab);
     assert.doesNotMatch(source, /(^|\/)\.\.(\/|$)|^\//);
     const dir = source.replace(/^\.\//, '');
-    const manifest = JSON.parse(files[`${dir}/.cursor-plugin/plugin.json`]);
-    assert.equal(manifest.name, name);
-    assert.ok(manifest.description.length > 40, `${name} has a description`);
-    assert.equal(manifest.logo, LOGO);
+    const entry = market.plugins.find((p) => p.name === name);
+    assert.ok(entry.description.length > 40, `${name} has a description`);
+    assert.equal(entry.logo, LOGO);
+    assert.ok(!existsSync(`${dir}/.cursor-plugin`), `${name} keeps its Cursor metadata in the root marketplace`);
     assert.ok(existsSync(`${dir}/README.md`), `${name} README`);
     const skills = readdirSync(`${dir}/skills`);
     assert.ok(skills.length > 0, `${name} has skills`);
