@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFile, readdir } from 'node:fs/promises';
 import { build, commandLike, interviewRefs } from '../scripts/sync.mjs';
 
-test('the copied skills, symptom index and interviews match the live Casebook', async () => {
+test('the copied skills and interviews match the live Casebook', async () => {
   const { files } = await build();
   for (const [path, text] of Object.entries(files)) {
     assert.equal(await readFile(path, 'utf8'), text, `${path} is out of date: run node scripts/sync.mjs`);
@@ -22,7 +22,3 @@ test('the casebook plugin has no text the directory reads as a command', async (
   assert.deepEqual(hits, []);
 });
 
-test('the symptom index is plain ASCII with no backticks', async () => {
-  const text = await readFile('plugins/casebook/skills/find-case/references/symptoms.md', 'utf8');
-  assert.deepEqual(text.match(/[^\x00-\x7f`]/g) ?? [], []);
-});
