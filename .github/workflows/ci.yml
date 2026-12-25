@@ -13,7 +13,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
+      - name: Install the lint rules from npm
+        run: npm install --prefix "$RUNNER_TEMP/lint" @frontendcasebook/eslint-plugin eslint stylelint
       - run: node --test 'tests/*.test.mjs'
+        env:
+          CASEBOOK_ESLINT_PLUGIN_DIR: ${{ runner.temp }}/lint/node_modules/@frontendcasebook/eslint-plugin
       - name: Validate the marketplace and plugins
         run: |
           npm install -g @anthropic-ai/claude-code

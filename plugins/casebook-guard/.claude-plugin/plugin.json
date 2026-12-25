@@ -1,0 +1,18 @@
+{
+  "name": "casebook-guard",
+  "version": "0.1.0",
+  "description": "After Claude edits a JavaScript, JSX or CSS file, run casebook-lint on it and hand back each finding with its case link.",
+  "author": {
+    "name": "Animesh Pandey",
+    "url": "https://frontendcasebook.com/about/"
+  },
+  "homepage": "https://github.com/frontendcasebook/casebook-plugins/tree/main/plugins/casebook-guard",
+  "repository": "https://github.com/frontendcasebook/casebook-plugins",
+  "license": "MIT",
+  "keywords": [
+    "frontend",
+    "eslint",
+    "stylelint",
+    "hooks"
+  ]
+}
