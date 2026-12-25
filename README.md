@@ -28,6 +28,10 @@ Claude Code plugins from [The Frontend Casebook](https://frontendcasebook.com/).
 
 The marketplace is named `frontendcasebook`. Third-party marketplaces don't update on their own unless you turn that on in `/plugin`, under Marketplaces.
 
+### In Cursor
+
+Every plugin except casebook-guard also has a `.cursor-plugin/plugin.json`, and `.cursor-plugin/marketplace.json` lists them. Until they are in the Cursor Marketplace, a team can import this repository as a team marketplace (Dashboard, Plugins & MCPs, New marketplace), or you can copy a plugin's folder into `~/.cursor/plugins/local` and reload the window. casebook-guard is left out because its hook reads Claude Code's hook input, which Cursor's hooks don't send.
+
 ## Privacy
 
 The plugins collect and keep nothing; [PRIVACY.md](PRIVACY.md) says what each one reads. Questions and bugs: [issues](https://github.com/frontendcasebook/casebook-plugins/issues).
@@ -50,7 +54,7 @@ Report a vulnerability privately: see [SECURITY.md](SECURITY.md). Every plugin, 
 
 ## Updating
 
-`node scripts/sync.mjs` copies the review and debug skills from frontendcasebook.com. Bump `version` in the plugin's `plugin.json` when its content changes, so installs see the new version.
+`node scripts/sync.mjs` copies the review and debug skills from frontendcasebook.com. Bump `version` in the plugin's `plugin.json` when its content changes, so installs see the new version. Then run `node scripts/cursor.mjs`, which writes the Cursor manifests from the Claude ones; a test fails while they differ.
 
 ## Tests
 

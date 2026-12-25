@@ -1,0 +1,22 @@
+{
+  "name": "casebook-worst-case",
+  "displayName": "Frontend Casebook Worst Case",
+  "version": "0.1.0",
+  "description": "Find what breaks in a component when it gets the worst real data, such as long names, unbroken tokens, missing fields, huge or negative money, empty and long lists, right-to-left text and emoji, with the fix and the Frontend Casebook case for each.",
+  "author": {
+    "name": "Animesh Pandey"
+  },
+  "homepage": "https://frontendcasebook.com/open-source/#casebook-worst-case",
+  "repository": "https://github.com/frontendcasebook/casebook-plugins",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "frontend",
+    "edge-cases",
+    "css",
+    "layout",
+    "i18n",
+    "testing",
+    "accessibility"
+  ],
+  "logo": "https://raw.githubusercontent.com/frontendcasebook/casebook-plugins/main/assets/logo.png"
+}

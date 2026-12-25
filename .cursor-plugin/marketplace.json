@@ -1,0 +1,46 @@
+{
+  "name": "frontendcasebook",
+  "owner": {
+    "name": "Animesh Pandey"
+  },
+  "metadata": {
+    "description": "Skills from The Frontend Casebook: a frontend reviewer, a debug coach, a symptom finder, mock system design interviews, a report explainer, a worst-case data review, a dashboard review, a PR description writer and a port parity check, each linked to the case or chapter that explains it."
+  },
+  "plugins": [
+    {
+      "name": "casebook",
+      "source": "./plugins/casebook",
+      "description": "Review frontend code for 20 faults, coach a bug before fixing it, and find the case for a symptom. Every answer links its case."
+    },
+    {
+      "name": "casebook-interview",
+      "source": "./plugins/casebook-interview",
+      "description": "Mock frontend system design interviews: 38 problems, a time box, and a scorecard that links the book chapter for each gap."
+    },
+    {
+      "name": "casebook-explain",
+      "source": "./plugins/casebook-explain",
+      "description": "Explain a Lighthouse, axe, HAR, headers, bundle, trace or browser error report in plain English, with the case behind each finding."
+    },
+    {
+      "name": "casebook-worst-case",
+      "source": "./plugins/casebook-worst-case",
+      "description": "Find what breaks in a component with the worst real data: long names, unbroken tokens, missing fields, huge money, empty lists, RTL text."
+    },
+    {
+      "name": "casebook-dashboard",
+      "source": "./plugins/casebook-dashboard",
+      "description": "Review a dashboard, chart or data table for figures a reader would misread: currency, rounding, time zones, comparisons, axes, states."
+    },
+    {
+      "name": "casebook-pr-writer",
+      "source": "./plugins/casebook-pr-writer",
+      "description": "Write a pull request description a stranger can review: before and now per change, what was not tested, screenshots, exact checks."
+    },
+    {
+      "name": "casebook-parity",
+      "source": "./plugins/casebook-parity",
+      "description": "Compare an old and a new version of a screen and list every gap a user would notice, each marked fix or keep, with its case."
+    }
+  ]
+}
