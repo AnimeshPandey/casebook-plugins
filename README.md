@@ -36,6 +36,15 @@ gemini extensions install https://github.com/frontendcasebook/casebook-plugins
 
 `gemini-extension.json` at the root makes this repository one Gemini CLI extension with the nine skills. Gemini CLI reads skills only from `skills/` at the root, so that folder holds copies of each plugin's skills.
 
+### In Codex and ChatGPT
+
+```
+codex plugin marketplace add frontendcasebook/casebook-plugins
+codex plugin add casebook-worst-case@frontendcasebook
+```
+
+Codex reads `.claude-plugin/marketplace.json` as it is. For the ChatGPT and Codex plugin directory, `node scripts/openai.mjs` writes one ZIP per plugin to `dist/openai/`, each with a portable `plugin.json` and its listing text. The guard plugin is left out, because the directory takes no hooks.
+
 ### In other agents
 
 ```
