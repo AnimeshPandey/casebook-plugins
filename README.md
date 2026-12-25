@@ -8,6 +8,7 @@ Claude Code plugins from [The Frontend Casebook](https://frontendcasebook.com/).
 | [casebook-guard](plugins/casebook-guard) | Hook: after Claude edits a JS, JSX or CSS file, run `casebook-lint` on it. Off by default; needs [`@frontendcasebook/eslint-plugin`](https://www.npmjs.com/package/@frontendcasebook/eslint-plugin) in the project. | MIT |
 | [casebook-interview](plugins/casebook-interview) | Skill: a mock frontend system design interview on one of 38 problems, scored with a link to the chapter for each gap. | CC BY 4.0 |
 | [casebook-explain](plugins/casebook-explain) | Skill: explain a Lighthouse report, axe results, a HAR export, response headers, bundle stats, a Chrome trace or a browser error, problems first, with the case behind each finding. | CC BY 4.0 |
+| [casebook-worst-case](plugins/casebook-worst-case) | Skill: find what breaks in a component or screen with the worst real data (long names, unbroken tokens, missing fields, huge or negative money, empty and long lists, right-to-left text), with the fix and the case for each. | CC BY 4.0 |
 
 ## Install
 
@@ -16,6 +17,7 @@ Claude Code plugins from [The Frontend Casebook](https://frontendcasebook.com/).
 /plugin install casebook@frontendcasebook
 /plugin install casebook-interview@frontendcasebook
 /plugin install casebook-explain@frontendcasebook
+/plugin install casebook-worst-case@frontendcasebook
 ```
 
 The marketplace is named `frontendcasebook`. Third-party marketplaces don't update on their own unless you turn that on in `/plugin`, under Marketplaces.
@@ -32,6 +34,7 @@ Report a vulnerability privately: see [SECURITY.md](SECURITY.md). Every plugin, 
 
 - The skill text in `plugins/casebook` is licensed under CC BY 4.0, see [plugins/casebook/LICENSE](plugins/casebook/LICENSE). Credit "The Frontend Casebook" with a link to https://frontendcasebook.com/.
 - The skill text in `plugins/casebook-explain` is licensed under CC BY 4.0, see [plugins/casebook-explain/LICENSE](plugins/casebook-explain/LICENSE).
+- The skill text in `plugins/casebook-worst-case` is licensed under CC BY 4.0, see [plugins/casebook-worst-case/LICENSE](plugins/casebook-worst-case/LICENSE).
 - The skill text in `plugins/casebook-interview` is licensed under CC BY 4.0. The interviews and chapters it reads from frontendcasebook.com come from [Frontend Design Mastery](https://github.com/AnimeshPandey/frontend-design-mastery) under the MIT licence.
 - The code (`plugins/casebook-guard`, `scripts`, `tests` and the workflows) is MIT licensed, see [LICENSE](LICENSE).
 - The cases on frontendcasebook.com are not covered by either licence. The plugins link to them.
