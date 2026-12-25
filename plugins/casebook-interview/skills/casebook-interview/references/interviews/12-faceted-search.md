@@ -71,7 +71,7 @@ The URL is the owner of filter state, so links, reloads, Back and Forward all wo
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Keeps every filter in the URL with defensive parsing, and uses replace for typing and sliders, push for committed facet changes.
 - **Senior:** Keys the query cache by a canonical filter string, dedups in-flight requests and serves Back from cache.

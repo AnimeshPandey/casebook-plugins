@@ -73,7 +73,7 @@ Treat every byte from users as hostile and give it no authority: render a docume
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Converts pasted HTML to the document model with a sanitizer configured against clobbering.
 - **Senior:** Serves previews in sandboxed frames with correct headers and accessible download paths.

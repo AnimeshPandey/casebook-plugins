@@ -69,7 +69,7 @@ Persist the upload id so a reload resumes from the stored chunks, retry failed c
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Uploads in chunks with resume, limits concurrency and reports progress per file.
 - **Senior:** Hashes in a worker so the page stays responsive, and validates type and size before upload.

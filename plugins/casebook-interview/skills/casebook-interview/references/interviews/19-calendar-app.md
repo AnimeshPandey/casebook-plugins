@@ -72,7 +72,7 @@ Store series as local wall time with a zone and expand on read, store all-day ev
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Stores recurring events as local wall time with an IANA zone and expands them for the visible range.
 - **Senior:** Lays out overlapping events in columns per cluster without one column per event.

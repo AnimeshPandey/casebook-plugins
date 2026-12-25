@@ -9,6 +9,9 @@ const get = async (url, as = 'text') => {
   return r[as]();
 };
 
+// Claude's plugin directory refuses text that reads like a command, flag, variable or config file name.
+export const commandLike = /\/plugin (install|marketplace)\b|(^|\s)-{1,2}[a-z]|\$[A-Za-z{(]|&#?\w+;|\b(npm|npx|pnpm|yarn|curl|wget|brew|pip|sudo|git)\b|\b[\w-]+(\.[\w-]+)*\.(json|[cm]?js|jsx|tsx?|ya?ml|toml|env|lock|sh)\b|\b[A-Z]{2,}_[A-Z_]+\b/;
+
 export const interviewRefs = 'plugins/casebook-interview/skills/casebook-interview/references';
 
 export async function build() {
@@ -21,7 +24,9 @@ export async function build() {
   const live = new Map(cases.map((c) => [c.slug, c]));
   const lines = Object.entries(symptoms)
     .filter(([slug]) => live.has(slug))
-    .map(([slug, list]) => `- ${list.map((s) => s.text).join('; ')} → [${live.get(slug).title}](${live.get(slug).url})`);
+    .map(([slug, list]) => [slug, list.map((s) => s.text).filter((t) => !commandLike.test(t))])
+    .map(([slug, list]) => [slug, list.length ? list : [live.get(slug).title]])
+    .map(([slug, list]) => `- ${list.join('; ')} → [${live.get(slug).title}](${live.get(slug).url})`);
   files['plugins/casebook/skills/find-case/references/symptoms.md'] = `# Symptoms and the case that explains each\n\n${lines.join('\n')}\n`;
 
   const chapters = await get(`${raw}/fdm/chapters.json`, 'json');

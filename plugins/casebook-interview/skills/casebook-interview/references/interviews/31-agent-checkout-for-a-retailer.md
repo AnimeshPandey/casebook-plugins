@@ -73,7 +73,7 @@ Expose a priced checkout session API with idempotent completion and one-time tok
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Designs the checkout session endpoints with totals and fees returned before payment.
 - **Senior:** Builds the confirm handoff page that says exactly what will be bought and what differs.

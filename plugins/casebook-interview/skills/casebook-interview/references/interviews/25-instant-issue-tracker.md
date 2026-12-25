@@ -77,7 +77,7 @@ Load the first view first and sync the rest in the background; send operations, 
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Builds view-first loading on a local database, with virtualized lists that filter locally.
 - **Senior:** Sends named operations, shows pending edits at once, and rebases them on the server's state.

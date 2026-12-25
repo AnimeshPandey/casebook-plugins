@@ -72,7 +72,7 @@ Load the player on intent, reserve its box, start low and let buffer level and m
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Explains segments, a bitrate ladder and how throughput-based and buffer-based selection fail differently.
 - **Senior:** Reserves the player's layout box and loads the player core only on intent.

@@ -76,7 +76,7 @@ Stream over AG-UI with a line-buffered SSE parser and a spec-conformant reducer,
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Streams with abort, parses SSE by lines, and keeps rendering under a frame budget on low-end devices.
 - **Senior:** Designs tool cards and approval prompts that act only on complete arguments and ask only for risky calls.

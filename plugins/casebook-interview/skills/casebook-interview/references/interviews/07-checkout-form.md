@@ -70,7 +70,7 @@ Persist the draft but never card fields, keep the pay button disabled while a re
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Validates on blur and submit, keeps step state in the URL and form draft, and never double-submits payment.
 - **Senior:** Uses an idempotency key for the order request and handles slow or failed payment without losing the cart.

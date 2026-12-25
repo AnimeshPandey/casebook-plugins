@@ -80,7 +80,7 @@ Order the work by the time it gives back: build caching and flaky-test quarantin
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Proposes affected-only builds, caching and flaky-test quarantine with concrete effects on CI time.
 - **Senior:** Adds performance budgets and field metrics per route, with checks in pull requests.

@@ -73,7 +73,7 @@ Filter retrieval by permissions inside the index, check cited documents live wit
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Streams an answer with citations that render as they complete and link to the source.
 - **Senior:** Explains why filtering the top 10 after retrieval leaves thin answers, and filters in the index instead.

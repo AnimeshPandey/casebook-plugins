@@ -68,7 +68,7 @@ Prefetch the next and previous photo, apply EXIF orientation on the server or wi
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Serves responsive images with srcset and reserved boxes, lazy-loads below the fold and never lazy-loads the first image.
 - **Senior:** Builds the lightbox as a modal dialog with a focus trap, Escape to close and focus returned to the thumbnail.

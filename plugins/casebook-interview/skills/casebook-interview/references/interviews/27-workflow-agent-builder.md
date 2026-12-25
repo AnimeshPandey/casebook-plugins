@@ -77,7 +77,7 @@ Keep the canvas fast with memoized nodes, culling and simpler shapes when zoomed
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Builds a canvas that stays smooth at 2,000 nodes with memoization, culling and level of detail.
 - **Senior:** Validates connections by port type and cycles, and explains what reaches a run anyway.

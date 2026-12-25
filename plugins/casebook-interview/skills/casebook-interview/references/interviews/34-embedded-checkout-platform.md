@@ -69,7 +69,7 @@ Keep card data inside our frames with a strict CSP, give merchants the tools to 
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Builds accessible card fields across frames with correct focus order and error text.
 - **Senior:** Implements height sync and the message protocol with origin and version checks.

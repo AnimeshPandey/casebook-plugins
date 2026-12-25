@@ -72,7 +72,7 @@ Make sign-in work in every browser with FedCM and a redirect, verify every token
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Builds the FedCM button with a redirect fallback and clear errors.
 - **Senior:** Builds the accessible waiting room and the list view of the seat map.

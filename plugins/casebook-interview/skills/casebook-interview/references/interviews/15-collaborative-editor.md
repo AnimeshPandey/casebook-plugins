@@ -73,7 +73,7 @@ Model the document as a schema-valid tree over a sequence that converges, send o
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Sends operations with ids or transforms instead of raw positions, and explains why positions diverge under concurrency.
 - **Senior:** Maps the local selection, remote cursors and comment anchors through every step.

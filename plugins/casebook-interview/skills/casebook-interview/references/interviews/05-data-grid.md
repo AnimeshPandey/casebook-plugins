@@ -71,7 +71,7 @@ Clipboard paste maps rows and columns onto the active range, formulas and cross-
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Virtualizes rows and columns, keeps cell selection by id and avoids layout thrashing while scrolling.
 - **Senior:** Breaks sort and filter of 100,000 rows into chunks or a worker so no task blocks input over 50 ms.

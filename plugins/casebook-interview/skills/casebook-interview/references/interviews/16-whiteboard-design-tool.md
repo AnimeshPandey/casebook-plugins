@@ -73,7 +73,7 @@ Keep the scene as data, draw it on canvas through a spatial index and dirty rect
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Draws to canvas with a scene graph, and hit tests through a spatial index and inverse transforms.
 - **Senior:** Repaints dirty rectangles for small changes and explains when a full redraw is cheaper.

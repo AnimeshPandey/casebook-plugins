@@ -71,7 +71,7 @@ Evaluate on the server with a stable hash, embed values for hydration, watch a v
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Buckets with a stable hash of flag key and user id, and hydrates from server-embedded values so SSR and client agree.
 - **Senior:** Logs exposures once per user, flag and variant when the variant renders, batched.

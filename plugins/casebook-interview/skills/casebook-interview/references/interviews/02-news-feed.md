@@ -72,7 +72,7 @@ Serve an app shell for fast first paint, load the first page with the HTML to av
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Uses cursor pagination with an intersection sentinel, normalizes posts by id and virtualizes once the list passes a few hundred items.
 - **Senior:** Reserves media space so new items and late images cause no layout shift, and keeps scroll position on Back.

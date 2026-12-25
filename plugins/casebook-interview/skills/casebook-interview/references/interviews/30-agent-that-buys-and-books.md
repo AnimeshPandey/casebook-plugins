@@ -71,7 +71,7 @@ Run tasks as durable runs with idempotency keys and parked waits; act with excha
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Shows a live task with steps and a clear approval sheet, following it across devices.
 - **Senior:** Explains why a booking must carry an idempotency key.

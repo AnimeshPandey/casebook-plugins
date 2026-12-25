@@ -69,7 +69,7 @@ Watch hydration cost on mid-tier phones, because SSR trades TTFB and CPU for fas
 
 ## Level expectations
 
-Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.1.2/interviews/LEVELS.md).
+Scored against [LEVELS.md](https://github.com/AnimeshPandey/frontend-design-mastery/blob/v3.2.0/interviews/LEVELS.md).
 
 - **Senior:** Server-renders the critical content, gives the hero image high priority and reserves space for late content.
 - **Senior:** Keeps randomness and time out of server HTML to avoid hydration mismatches.
