@@ -1,0 +1,26 @@
+name: Directory branches
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+concurrency: directory-branches
+jobs:
+  move:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Move the directory branch of each plugin that changed
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          for dir in plugins/*/; do
+            name=$(basename "$dir")
+            if git cat-file -e "$BEFORE^{commit}" 2>/dev/null && git diff --quiet "$BEFORE" HEAD -- "$dir"; then
+              continue
+            fi
+            git push origin "HEAD:refs/heads/directory-$name"
+            echo "directory-$name now at $GITHUB_SHA"
+          done
