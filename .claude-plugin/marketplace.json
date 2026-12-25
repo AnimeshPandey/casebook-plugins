@@ -1,6 +1,6 @@
 {
   "name": "frontendcasebook",
-  "description": "Plugins from The Frontend Casebook: a frontend reviewer, a debug coach, a symptom finder and mock system design interviews, each linked to the case or chapter that explains it.",
+  "description": "Plugins from The Frontend Casebook: a frontend reviewer, a debug coach, a symptom finder, a lint hook and mock system design interviews, each linked to the case or chapter that explains it.",
   "owner": {
     "name": "Animesh Pandey",
     "url": "https://frontendcasebook.com/about/"
@@ -11,6 +11,13 @@
       "source": "./plugins/casebook",
       "description": "Review frontend code for 20 faults, coach a bug before fixing it, and find the case for a symptom. Every answer links its case.",
       "category": "development"
+    },
+    {
+      "name": "casebook-guard",
+      "source": "./plugins/casebook-guard",
+      "description": "After Claude edits a JavaScript, JSX or CSS file, run casebook-lint on it and hand back any finding with its case link.",
+      "category": "development",
+      "defaultEnabled": false
     },
     {
       "name": "casebook-interview",
