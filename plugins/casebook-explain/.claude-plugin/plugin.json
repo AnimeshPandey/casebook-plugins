@@ -1,0 +1,26 @@
+{
+  "name": "casebook-explain",
+  "displayName": "Frontend Casebook Explain",
+  "version": "0.1.0",
+  "description": "Explain a Lighthouse report, axe results, a HAR export, response headers, bundle stats, a Chrome trace or a browser error in plain English, and link the Frontend Casebook case behind each finding.",
+  "author": {
+    "name": "Animesh Pandey",
+    "url": "https://frontendcasebook.com/about/"
+  },
+  "homepage": "https://frontendcasebook.com/tools/",
+  "repository": "https://github.com/frontendcasebook/casebook-plugins",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "frontend",
+    "lighthouse",
+    "accessibility",
+    "performance",
+    "web-vitals",
+    "security-headers",
+    "bundle-size"
+  ],
+  "privacyPolicyUrl": "https://github.com/frontendcasebook/casebook-plugins/blob/main/PRIVACY.md",
+  "supportUrl": "https://github.com/frontendcasebook/casebook-plugins/issues",
+  "documentationUrl": "https://github.com/frontendcasebook/casebook-plugins/blob/main/plugins/casebook-explain/README.md",
+  "termsOfServiceUrl": "https://github.com/frontendcasebook/casebook-plugins/blob/main/plugins/casebook-explain/LICENSE"
+}

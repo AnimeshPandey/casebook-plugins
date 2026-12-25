@@ -1,6 +1,6 @@
 {
   "name": "frontendcasebook",
-  "description": "Plugins from The Frontend Casebook: a frontend reviewer, a debug coach, a symptom finder, a lint hook and mock system design interviews, each linked to the case or chapter that explains it.",
+  "description": "Plugins from The Frontend Casebook: a frontend reviewer, a debug coach, a symptom finder, a lint hook, mock system design interviews and a report explainer, each linked to the case or chapter that explains it.",
   "owner": {
     "name": "Animesh Pandey",
     "url": "https://frontendcasebook.com/about/"
@@ -53,6 +53,23 @@
         "interview",
         "interview-prep",
         "practice",
+        "skills"
+      ]
+    },
+    {
+      "name": "casebook-explain",
+      "source": "./plugins/casebook-explain",
+      "description": "Explain a Lighthouse, axe, HAR, headers, bundle, trace or browser error report in plain English, with the case behind each finding.",
+      "category": "development",
+      "homepage": "https://frontendcasebook.com/open-source/#casebook-explain",
+      "keywords": [
+        "frontend",
+        "lighthouse",
+        "accessibility",
+        "performance",
+        "web-vitals",
+        "security-headers",
+        "bundle-size",
         "skills"
       ]
     }
