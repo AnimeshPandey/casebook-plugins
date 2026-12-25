@@ -1,0 +1,31 @@
+import { writeFile } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+
+const site = 'https://frontendcasebook.com';
+const raw = 'https://raw.githubusercontent.com/AnimeshPandey/frontendcasebook/main/src/_data';
+const get = async (url, as = 'text') => {
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(`${r.status} ${url}`);
+  return r[as]();
+};
+
+export async function build() {
+  const files = {};
+  for (const skill of ['casebook-review', 'debug-coach']) {
+    files[`plugins/casebook/skills/${skill}/SKILL.md`] = await get(`${site}/tools/skills/${skill}/SKILL.md`);
+  }
+  const { cases } = await get(`${site}/data/cases.json`, 'json');
+  const symptoms = await get(`${raw}/symptoms.json`, 'json');
+  const live = new Map(cases.map((c) => [c.slug, c]));
+  const lines = Object.entries(symptoms)
+    .filter(([slug]) => live.has(slug))
+    .map(([slug, list]) => `- ${list.map((s) => s.text).join('; ')} → [${live.get(slug).title}](${live.get(slug).url})`);
+  files['plugins/casebook/skills/find-case/references/symptoms.md'] = `# Symptoms and the case that explains each\n\n${lines.join('\n')}\n`;
+  return { files, missing: cases.filter((c) => !symptoms[c.slug]).map((c) => c.slug) };
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const { files, missing } = await build();
+  for (const [path, text] of Object.entries(files)) await writeFile(path, text);
+  console.log(`Wrote ${Object.keys(files).length} files.${missing.length ? ` Live cases with no symptoms: ${missing.join(', ')}` : ''}`);
+}

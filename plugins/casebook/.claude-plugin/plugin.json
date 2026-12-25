@@ -1,0 +1,20 @@
+{
+  "name": "casebook",
+  "version": "0.1.0",
+  "description": "Review frontend code for 20 faults, coach a bug before fixing it, and find the case for a symptom. Every answer links its case on frontendcasebook.com.",
+  "author": {
+    "name": "Animesh Pandey",
+    "url": "https://frontendcasebook.com/about/"
+  },
+  "homepage": "https://frontendcasebook.com/tools/skills/",
+  "repository": "https://github.com/AnimeshPandey/casebook-plugins",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "frontend",
+    "code-review",
+    "react",
+    "css",
+    "accessibility",
+    "debugging"
+  ]
+}
