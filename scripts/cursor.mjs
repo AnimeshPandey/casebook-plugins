@@ -12,30 +12,29 @@ export const LOGO = 'https://raw.githubusercontent.com/frontendcasebook/casebook
 export function cursorFiles() {
   const claude = json('.claude-plugin/marketplace.json');
   const entries = claude.plugins.filter((e) => !SKIP.has(e.name));
-  const files = {
+  return {
     '.cursor-plugin/marketplace.json': text({
       name: claude.name,
       owner: { name: claude.owner.name },
       metadata: { description: 'Skills from The Frontend Casebook: a frontend reviewer, a debug coach, a symptom finder, mock system design interviews, a report explainer, a worst-case data review, a dashboard review, a PR description writer and a port parity check, each linked to the case or chapter that explains it.' },
-      plugins: entries.map((e) => ({ name: e.name, source: e.source, description: e.description })),
+      // Kept out of plugins/: the directory refuses text naming an image.
+      plugins: entries.map((e) => {
+        const p = json(`${e.source}/.claude-plugin/plugin.json`);
+        return {
+          name: e.name,
+          source: e.source,
+          description: p.description,
+          version: p.version,
+          author: { name: p.author.name },
+          homepage: e.homepage,
+          repository: p.repository,
+          license: p.license,
+          keywords: p.keywords,
+          logo: LOGO,
+        };
+      }),
     }),
   };
-  for (const e of entries) {
-    const p = json(`${e.source}/.claude-plugin/plugin.json`);
-    files[`${e.source.replace(/^\.\//, '')}/.cursor-plugin/plugin.json`] = text({
-      name: p.name,
-      displayName: p.displayName,
-      version: p.version,
-      description: p.description,
-      author: { name: p.author.name },
-      homepage: e.homepage,
-      repository: p.repository,
-      license: p.license,
-      keywords: p.keywords,
-      logo: LOGO,
-    });
-  }
-  return files;
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

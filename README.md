@@ -56,7 +56,7 @@ The [skills](https://github.com/vercel-labs/skills) command, from the open skill
 
 ### In Cursor
 
-Every plugin except casebook-guard also has a `.cursor-plugin/plugin.json`, and `.cursor-plugin/marketplace.json` lists them. Until they are in the Cursor Marketplace, a team can import this repository as a team marketplace (Dashboard, Plugins & MCPs, New marketplace), or you can copy a plugin's folder into `~/.cursor/plugins/local` and reload the window. casebook-guard is left out because its hook reads Claude Code's hook input, which Cursor's hooks don't send.
+`.cursor-plugin/marketplace.json` lists every plugin except casebook-guard, with its Cursor details. They stay out of the plugin folders, because the Claude directory refuses a plugin whose files name an image, and Cursor's logo field does. Until they are in the Cursor Marketplace, a team can import this repository as a team marketplace (Dashboard, Plugins & MCPs, New marketplace), or you can copy a plugin's folder into `~/.cursor/plugins/local` and reload the window. casebook-guard is left out because its hook reads Claude Code's hook input, which Cursor's hooks don't send.
 
 ## Privacy
 
@@ -80,7 +80,7 @@ Report a vulnerability privately: see [SECURITY.md](SECURITY.md). Every plugin, 
 
 ## Updating
 
-`node scripts/sync.mjs` copies the review and debug skills from frontendcasebook.com. Bump `version` in the plugin's `plugin.json` when its content changes, so installs see the new version. Then run `node scripts/cursor.mjs` and `node scripts/gemini.mjs`, which write the Cursor manifests and the Gemini skill copies from the plugins; a test fails while either differs.
+`node scripts/sync.mjs` copies the review and debug skills from frontendcasebook.com. Bump `version` in the plugin's `plugin.json` when its content changes, so installs see the new version. Then run `node scripts/cursor.mjs` and `node scripts/gemini.mjs`, which write the Cursor marketplace file and the Gemini skill copies from the plugins; a test fails while either differs.
 
 ## Tests
 
