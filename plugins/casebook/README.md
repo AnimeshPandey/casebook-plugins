@@ -11,7 +11,7 @@ They run in your own agent. Nothing is sent to the Casebook.
 ## Install
 
 ```
-/plugin marketplace add AnimeshPandey/casebook-plugins
+/plugin marketplace add frontendcasebook/casebook-plugins
 /plugin install casebook@frontendcasebook
 ```
 
