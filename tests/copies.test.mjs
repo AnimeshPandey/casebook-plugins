@@ -10,13 +10,12 @@ test('the copied skills match the live Casebook', async () => {
   }
 });
 
-test('the skill plugins have no text the directory reads as a command', async () => {
+test('the plugins have no text the directory reads as a command', async () => {
   const hits = [];
-  for (const dir of ['plugins/casebook', 'plugins/casebook-interview']) {
-    const files = (await readdir(dir, { recursive: true })).filter((f) => /\.(md|json)$/.test(f));
-    for (const f of files) {
-      (await readFile(`${dir}/${f}`, 'utf8')).split('\n').forEach((line, i) => commandLike.test(line) && hits.push(`${dir}/${f}:${i + 1}`));
-    }
+  // hooks.json has to name its hook and command.
+  const files = (await readdir('plugins', { recursive: true })).filter((f) => /\.(md|json)$/.test(f) && !f.endsWith('hooks.json'));
+  for (const f of files) {
+    (await readFile(`plugins/${f}`, 'utf8')).split('\n').forEach((line, i) => commandLike.test(line) && hits.push(`plugins/${f}:${i + 1}`));
   }
   assert.deepEqual(hits, []);
 });
