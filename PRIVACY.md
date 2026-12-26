@@ -1,6 +1,6 @@
 # Privacy
 
-This covers the eight plugins in this repository: `casebook`, `casebook-interview`, `casebook-guard`, `casebook-explain`, `casebook-worst-case`, `casebook-dashboard`, `casebook-pr-writer` and `casebook-parity`. Last changed 25 December 2026.
+This covers the eight plugins in this repository: `casebook`, `casebook-interview`, `casebook-guard`, `casebook-explain`, `casebook-worst-case`, `casebook-dashboard`, `casebook-pr-writer` and `casebook-parity`. Last changed 26 December 2026.
 
 ## In short
 
@@ -24,7 +24,7 @@ The plugins collect nothing. They have no server, no analytics and no account, a
 - Your conversation with Claude is handled by Anthropic under your own account and Anthropic's terms. The plugins add no other service.
 - Claude Code downloads and updates the plugins from GitHub, under GitHub's privacy statement.
 - frontendcasebook.com pages follow the site's own [privacy page](https://frontendcasebook.com/privacy/).
-- The plugins are not aimed at people under 18.
+- The plugins suit everyone 13 and over.
 
 ## Questions
 
